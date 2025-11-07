@@ -10,7 +10,9 @@
                  [cheshire "5.11.0"]
                  [compojure "1.7.0"]
                  [org.clojure/tools.logging "1.2.4"]
-                 [amazonica "0.3.161"]]
+                 [amazonica "0.3.161"]
+                 ;; Test dependencies
+                 [ring/ring-mock "0.4.0" :scope "test"]]
   :main ^:skip-aot bedrock-agentcore.core
   :target-path "target/%s"
   :profiles {:uberjar {:aot :all
