@@ -4,6 +4,10 @@
 
 Deploy your local AI agent to Bedrock AgentCore with zero infrastructure using Clojure.
 
+
+[![Clojars Project](https://img.shields.io/clojars/v/org.clojars.pvgomes/bedrock-agentcore.svg)](https://clojars.org/org.clojars.pvgomes/bedrock-agentcore)
+
+
 ## 🚀 Quick Start
 
 ```clojure
@@ -36,7 +40,7 @@ Deploy your local AI agent to Bedrock AgentCore with zero infrastructure using C
 Add to your `project.clj`:
 
 ```clojure
-[bedrock-agentcore "1.0.0"]
+[org.clojars.pvgomes/bedrock-agentcore "1.0.0"]
 ```
 
 Or for Leiningen:

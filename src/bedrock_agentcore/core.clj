@@ -70,6 +70,7 @@
   (routes
     (GET "/ping" [] ping-handler)
     (POST "/" [] (entrypoint-handler (:entrypoint-fn app)))
+    (POST "/invoke" [] (entrypoint-handler (:entrypoint-fn app)))
     (route/not-found {:status 404
                       :headers {"Content-Type" "application/json"}
                       :body (json/generate-string {:error "Not found"})})))

@@ -4,14 +4,14 @@
             [cheshire.core :as json]))
 
 (defprotocol MemoryClient
-  (store-memory [this namespace session-id content metadata])
+  (store-memory [this namespace session-id content])
   (retrieve-memory [this namespace session-id])
   (delete-memory [this namespace session-id])
   (delete-all-memory [this namespace]))
 
 (defrecord BedrockMemoryClient [region]
   MemoryClient
-  (store-memory [this namespace session-id content metadata]
+  (store-memory [this namespace session-id content]
     (try
       (log/info "Storing memory" {:namespace namespace :session-id session-id})
       ;; Implementation would call Bedrock Memory API

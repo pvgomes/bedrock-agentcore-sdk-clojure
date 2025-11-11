@@ -1,4 +1,4 @@
-(defproject org.clojars.pvgomes/bedrock-agentcore "1.0.0"
+(defproject org.clojars.pvgomes/bedrock-agentcore "1.0.1"
   :description "Unofficial Bedrock AgentCore SDK for Clojure"
   :url "https://github.com/pvgomes/bedrock-agentcore-sdk-clojure"
   :license {:name "Apache License 2.0"
