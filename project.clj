@@ -1,4 +1,4 @@
-(defproject bedrock-agentcore "1.0.0"
+(defproject org.clojars.pvgomes/bedrock-agentcore "1.0.0"
   :description "Unofficial Bedrock AgentCore SDK for Clojure"
   :url "https://github.com/pvgomes/bedrock-agentcore-sdk-clojure"
   :license {:name "Apache License 2.0"
@@ -13,6 +13,12 @@
                  [amazonica "0.3.161"]
                  ;; Test dependencies
                  [ring/ring-mock "0.4.0" :scope "test"]]
+  :repositories [["clojars" {:url "https://repo.clojars.org/"
+                             :sign-releases false}]]
+  :deploy-repositories [["clojars" {:url "https://repo.clojars.org/"
+                                    :username :env/clojars_username
+                                    :password :env/clojars_password
+                                    :sign-releases false}]]
   :main ^:skip-aot bedrock-agentcore.core
   :target-path "target/%s"
   :profiles {:uberjar {:aot :all
